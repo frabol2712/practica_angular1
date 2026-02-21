@@ -1,0 +1,11 @@
+
+
+<header class="header">
+    <h1 style="text-align: center; font-size: 50px; color:antiquewhite">Catalogo</h1>
+</header>
+<section class="grid">
+@for (p of products(); track p.id) {
+    <app-product-card [product]="p"></app-product-card>
+}
+</section>
+
